@@ -1,0 +1,10 @@
+
+body {
+  background-color: #f5f5f4; /* bg-stone-50 */
+  color: #1c1917; /* text-stone-900 */
+  font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+.serif {
+  font-family: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+}
